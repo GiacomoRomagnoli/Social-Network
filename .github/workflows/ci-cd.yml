@@ -29,7 +29,7 @@ jobs:
       cancel-in-progress: true
     steps:
       - name: Checkout
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v4.4.0
 
       # we chose this action because it already contains several CI steps we needed, like 'build' 'test'
       - name: Build using Gradle
@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v4.4.0
 
       - name: Generate coverage report
         uses: DanySK/build-check-deploy-gradle-action@3.7.6
